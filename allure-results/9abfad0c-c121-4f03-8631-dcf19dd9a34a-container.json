@@ -1,0 +1,1 @@
+{"uuid":"9abfad0c-c121-4f03-8631-dcf19dd9a34a","name":"TestCases.Cartjsonschemavalidation","children":["68687d51-1e87-4caa-adf2-86e0813baa70"],"befores":[{"name":"projectsetup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1757767196979,"stop":1757767197842}],"afters":[],"start":1757767196922,"stop":1757767204528}
